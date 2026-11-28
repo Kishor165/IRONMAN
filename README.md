@@ -131,7 +131,6 @@ Example:
 ```text
 "Biometrics verified. Welcome back, Mr. Stark."
 ```
-
 Voice output is triggered by system events and user commands.
 
 ---
