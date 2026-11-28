@@ -141,7 +141,6 @@ Voice output is triggered by system events and user commands.
 The interface combines a futuristic military/HUD aesthetic with Stark-inspired colors.
 
 ### Color System
-
 * 🔴 Stark Red
 * 🟡 Stark Gold
 * 🔵 Arc Reactor Cyan
