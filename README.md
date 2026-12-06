@@ -27,6 +27,7 @@ The project recreates a high-tech Iron Man-style dashboard featuring an **Arc Re
 * Click interaction for power spikes
 * 
 * Pulsing core animation
+* 
 * Futuristic HUD targeting rings
 
 ### 🦾 Stark Armor Vault
