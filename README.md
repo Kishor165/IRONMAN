@@ -22,7 +22,6 @@ The project recreates a high-tech Iron Man-style dashboard featuring an **Arc Re
 
 * Interactive animated Arc Reactor
 * Canvas-based rendering
-* 
 * Rotating reactor components
 * 
 * Dynamic power output
