@@ -30,7 +30,6 @@ Select between multiple armor configurations:
 | Mark XLII  | Prodigal Son  |   90% |   88% |      92% |  Mach 8.0 |
 | Mark L     | Bleeding Edge |   98% |   96% |      98% | Mach 10.2 |
 | Mark LXXXV | Nano Apex     | 99.4% |   99% |     100% | Mach 12.4 |
-
 The armor telemetry updates dynamically when a different suit is selected.
 ---
 
