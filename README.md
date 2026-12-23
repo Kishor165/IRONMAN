@@ -56,7 +56,6 @@ J.A.R.V.I.S. responds through:
 Hold the palm scanner to initiate authentication.
 
 The interface simulates:
-
 ```text
 SCANNING IN PROGRESS...
 
